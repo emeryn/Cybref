@@ -14746,7 +14746,7 @@ feed-sharing,,,NetNewsWire 2.0,[Ranchero_Software],[Ranchero_Software],,,,,,Defi
 feldwesen,,tcp,proprietary,[Kiel_University_of_Applied_Sciences],[Matthias-Christian_Ott],2016-06-19,,,,,Defined TXT keys: None
 firetask,,,Firetask task sharing and synchronization protocol,[Gerald_Aquila],[Gerald_Aquila],,,,,,Defined TXT keys: None
 fish,,,Fish,[Oriol_Ferrer_Mesia],[Oriol_Ferrer_Mesia],,,,,,Defined TXT keys: None
-fisk,,tcp,Fiscalization service of Click.al,[Armando_Vrushi],[Armando_Vrushi],2021-09-27,,,,,Defined TXT keys: fisk-srv
+fisk,,tcp,Fiscalization service of Click.al,[Armando_Vrushi],[Armando_Vrushi],2021-09-27,2026-11-30,,,,"Defined TXT keys: fisk-srv, txtvers, protovers, id, env, nipt, reg, more, sw"
 fix,,,Financial Information Exchange (FIX) Protocol,[Joakim_Johansson],[Joakim_Johansson],,,,,,"Defined TXT keys:   Currently valid enumerated values:
    FIX Session Protocol Versions (SESSIONVERSION): 1.1
    FIX Application Protocol Versions (APPLICATIONVERSION): 2.7, 3.0, 4.0, 4.1, 4.2, 4.3, 4.4, 5.0
