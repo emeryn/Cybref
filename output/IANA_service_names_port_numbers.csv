@@ -14839,6 +14839,7 @@ hpr-tstlnx,,,HP Remote Test System for Linux-based Systems,[Jeffrey_J_Walls],[Je
 hpr-tstwin,,,HP Remote Test System for Microsoft Windows Systems,[Jeffrey_J_Walls],[Jeffrey_J_Walls],,,,,,"Defined TXT keys: xp, vista"
 hs-off,,,Hobbyist Software Off Discovery,[Rob_Jonson],[Rob_Jonson],,,,,,Defined TXT keys: None
 htsp,,,Home Tv Streaming Protocol,[Andreas_Oman],[Andreas_Oman],,,,,,Defined TXT keys: None
+http-qsl,,tcp,HTTP over QSL (Quantum Secure Layer),[Space_AI_Inc.],[Diego_Favarolo],2026-12-16,,,,,Defined TXT keys: None
 https,,tcp,HTTP over SSL/TLS,[Tim_Berners_Lee],[Tim_Berners_Lee],,,,,,"Web browsers like Safari and Internet Explorer (with the Bonjour for Windows plugin)
       DO NOT browse for DNS-SD service type ""_https._tcp"" in addition to browsing for ""_http._tcp"".
       This is a conscious decision to reduce proliferation of service types, to help keep
@@ -15279,6 +15280,8 @@ scoop-sftp,,tcp,The service name is used by the SFTP protocol to upload log file
 scoop-sftp,,udp,The service name is used by the SFTP protocol to upload log files from vehicles to road side units in a securely way in a cooperative intelligent transportation system.,[SCOOP_at_F_Project],[Houda_Labiod],2016-02-04,,,,,Defined TXT keys: None
 scpi-raw,,,IEEE 488.2 (SCPI) Socket,[Nick_Barendt_3],[Nick_Barendt_3],,,,,,Defined TXT keys: None
 scpi-telnet,,,IEEE 488.2 (SCPI) Telnet,[Nick_Barendt_3],[Nick_Barendt_3],,,,,,Defined TXT keys: None
+sdmlink,,tcp,SDM-Link Isochronous PCM/DSD Audio,[SDM_Lab],[Kirill_Sholokhov],2026-12-17,,[draft-sholokhov-sdmlink-00],,,"Defined TXT keys: proto, udp, mtu, features, dsd, pcm ([draft-sholokhov-sdmlink-00, Section 3.1])"
+sdmlink,,udp,SDM-Link Isochronous PCM/DSD Audio,[SDM_Lab],[Kirill_Sholokhov],2026-12-17,,[draft-sholokhov-sdmlink-00],,,"Defined TXT keys: proto, udp, mtu, features, dsd, pcm ([draft-sholokhov-sdmlink-00, Section 3.1])"
 sdsharing,,,Speed Download,[Yazsoft],[Yazsoft],,,,,,Defined TXT keys: None
 secugen-connect,,tcp,SecuGen Connect local biometric bridge,[SecuGen_Corporation],[SecuGen_Corporation],2026-09-04,2026-09-07,[https://connect.secugen.com/dev-guide-doc/bridge-api-contract],,,Defined TXT keys: None
 see,,,SubEthaEdit 2,[TheCodingMonkeys],[TheCodingMonkeys],,,,,,"Defined TXT keys: txtvers=1, name=<Full Name>, userid=<User ID>, version=2"
