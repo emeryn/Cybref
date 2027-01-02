@@ -14597,6 +14597,7 @@ chili,,,The CHILI Radiology System,[Andre_Schroter],[Andre_Schroter],,,,,,Define
 ciao,,tcp,Ciao Arduino Protocol,[Mike_Colagrosso],[Mike_Colagrosso],2011-10-24,,,,,Defined TXT keys: see www.ciaoapp.com
 cip4discovery,,,Discovery of JDF (CIP4 Job Definition Format) enabled devices,[Stefan_Daun],[Stefan_Daun],,,,,,Defined TXT keys: None
 clipboard,,,Clipboard Sharing,,,,,,,,Defined TXT keys: None
+clipbridge,,udp,ClipBridge clipboard peer discovery,[MACSBOOST],[John_McAlpine],2027-01-01,2027-01-02,,,,Defined TXT keys: None
 clique,,udp,Clique Link-Local Multicast Chat Room,[Telepathy_project],[Telepathy_project],,,,,,Defined TXT keys: see http://telepathy.freedesktop.org/xmpp/clique
 clscts,,,Oracle CLS Cluster Topology Service,[David_Brower],[David_Brower],,,,,,Defined TXT keys: None
 collabio,,tcp,Collabio,[XCDS_International_Ltd.],[Dmitriy_Rusakov],2020-07-29,,,,,"Defined TXT keys: firstName, lastName, documentName"
@@ -15498,8 +15499,9 @@ vapix-https,,tcp,Indicator for VAPIX support over HTTPS,[Axis_Communications],[C
 ve-decoder,,,American Dynamics VideoEdge Decoder Control Service,[Gary_Sands],[Gary_Sands],,,,,,"Defined TXT keys: txtvers, macaddress, protovers, model, serial, path, idp"
 ve-encoder,,,American Dynamics VideoEdge Encoder Control Service,[Gary_Sands],[Gary_Sands],,,,,,"Defined TXT keys: txtvers, macaddress, protovers, model, serial, path, idp"
 ve-recorder,,,American Dynamics VideoEdge Recorder Control Service,[Gary_Sands],[Gary_Sands],,,,,,"Defined TXT keys: txtvers, macaddress, protovers, model, serial, path, idp"
-vedabase,,tcp,Application specific synchronization protocol,[Peter_Kollath_2],[Peter_Kollath_2],2014-05-27,,,,,Defined TXT keys:  txtvers=1
+vedabase,,tcp,Application specific synchronization protocol,[Peter_Kollath_2],[Peter_Kollath_2],2014-05-27,,,,,Defined TXT keys: txtvers=1
 vhusb,,tcp,USB over IP Sharing System,[VirtualHere_Pty_Ltd],[Michael_Broadfoot],2015-04-02,,,,,Defined TXT keys: <serial number of server>
+vidiview,,tcp,VidiView Enterprise Imaging API,[Distributed_Medical_AB],[Björn_Lundmark],2026-12-29,,,,,Defined TXT keys: None
 virtualdj,,,VirtualDJ Remote Control protocol,[Atomix_Productions],[Stephane_Clavel],2011-10-12,,,,,Defined TXT keys: None
 visel,,,visel Q-System services,[Lehpaner_Sasa],[Lehpaner_Sasa],,,,,,"Defined TXT keys:   Version=<service version>
   Type=<service type>
